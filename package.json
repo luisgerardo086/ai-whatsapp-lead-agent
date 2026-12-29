@@ -1,0 +1,30 @@
+{
+  "name": "ai-whatsapp-lead-agent",
+  "version": "1.0.0",
+  "description": "WhatsApp Cloud API webhook that qualifies inbound leads with an LLM and stores them in Supabase/Postgres.",
+  "type": "module",
+  "main": "dist/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "test": "tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit"
+  },
+  "keywords": [
+    "whatsapp",
+    "cloud-api",
+    "lead-qualification",
+    "llm",
+    "supabase",
+    "rls",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
